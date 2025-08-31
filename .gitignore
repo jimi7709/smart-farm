@@ -1,0 +1,15 @@
+# env & secrets
+.env
+*.env
+**/secrets/*
+# python
+**/__pycache__/
+**/*.pyc
+**/venv/
+# node
+frontend/node_modules/
+**/dist/
+# docker volumes & misc
+**/volumes/
+*.log
+.DS_Store
